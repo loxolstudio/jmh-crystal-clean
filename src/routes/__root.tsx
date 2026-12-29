@@ -81,21 +81,35 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "JMH Crystal Clean | Pure-Water Window, Gutter & Solar Panel Cleaning" },
+      {
+        name: "description",
+        content:
+          "Pure-water window, gutter and solar panel cleaning across Pelsall, Walsall and Cannock. Free, no-obligation quotes on WhatsApp.",
+      },
+      { name: "author", content: "JMH Crystal Clean" },
+      { name: "theme-color", content: "#070D19" },
+      { property: "og:title", content: "JMH Crystal Clean | Pure-Water Window, Gutter & Solar Panel Cleaning" },
+      {
+        property: "og:description",
+        content:
+          "Pure-water window, gutter and solar panel cleaning across Pelsall, Walsall and Cannock. Free, no-obligation quotes on WhatsApp.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -106,7 +120,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en-GB">
       <head>
         <HeadContent />
       </head>

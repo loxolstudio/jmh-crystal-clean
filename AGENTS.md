@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Business facts (contact details, services, areas, review) live in `src/lib/business.ts`; components read from it. Why: one place to change a detail, and nothing invented creeps into markup.
+- Homepage sections live in `src/components/home/` and are composed in `src/routes/index.tsx`. Why: the site is a single page.
+- Media are CDN assets referenced through `src/assets/*.asset.json` pointers. Why: keeps media out of the repo.
+- The hero 3D stage (`hero-stage.tsx`) is built on three.js / React Three Fiber with the `3d-game` skill, loaded lazily behind `<ClientOnly>` so the page still server-renders. Before any change to the stage, its rendering or its performance, read that skill. Why: flicker, freezes and lag in a three.js scene have causes that the obvious fix misses, and there is no WebGL on the server.
