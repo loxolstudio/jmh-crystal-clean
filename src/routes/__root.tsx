@@ -89,7 +89,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "JMH Crystal Clean" },
       { name: "theme-color", content: "#070D19" },
-      { property: "og:title", content: "JMH Crystal Clean | Pure-Water Window, Gutter & Solar Panel Cleaning" },
+      {
+        property: "og:title",
+        content: "JMH Crystal Clean | Pure-Water Window, Gutter & Solar Panel Cleaning",
+      },
       {
         property: "og:description",
         content:
@@ -103,7 +106,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.svg`, type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {

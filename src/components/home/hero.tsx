@@ -11,7 +11,7 @@ const HeroStage = lazy(() => import("./hero-stage"));
 
 const nav = [
   { href: "#services", label: "Services" },
-  { href: "#difference", label: "Before & after" },
+  { href: "#difference", label: "Why JMH" },
   { href: "#community", label: "Community" },
   { href: "#areas", label: "Areas" },
 ] as const;
@@ -31,10 +31,16 @@ export function SiteHeader() {
       <div
         className={cn(
           "mx-auto flex h-14 max-w-[96rem] items-center justify-between gap-3 rounded-full border px-3 pl-4 transition-[background-color,border-color,backdrop-filter] duration-500 lg:h-16 lg:px-4 lg:pl-6",
-          solid ? "border-midnight-line bg-midnight/75 backdrop-blur-xl" : "border-transparent bg-transparent",
+          solid
+            ? "border-midnight-line bg-midnight/75 backdrop-blur-xl"
+            : "border-transparent bg-transparent",
         )}
       >
-        <a href="#top" className="flex min-w-0 items-center gap-2.5" aria-label={`${business.name} home`}>
+        <a
+          href="#top"
+          className="flex min-w-0 items-center gap-2.5"
+          aria-label={`${business.name} home`}
+        >
           <LogoMark className="size-8 shrink-0" />
           <span className="truncate font-display text-[1.05rem] font-bold tracking-tight lg:text-lg">
             {business.name}
@@ -74,7 +80,11 @@ export function Hero() {
       className="relative isolate flex h-svh min-h-[40rem] touch-pan-y flex-col justify-end overflow-hidden bg-midnight text-midnight-foreground select-none lg:justify-center"
     >
       <div className="absolute inset-0 -z-10">
-        <div aria-hidden="true" className="absolute inset-0" style={{ backgroundImage: "var(--gradient-hero-fallback)" }} />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0"
+          style={{ backgroundImage: "var(--gradient-hero-fallback)" }}
+        />
         <ClientOnly fallback={null}>
           <Suspense fallback={null}>
             <HeroStage />
@@ -94,7 +104,10 @@ export function Hero() {
 
       <div className="mx-auto w-full max-w-[96rem] px-5 pb-9 lg:px-10 lg:pt-16 lg:pb-0">
         <p className="tech fade-up glass-dark inline-flex items-center gap-2.5 rounded-full px-3.5 py-2">
-          <span aria-hidden="true" className="size-1.5 rounded-full bg-aqua shadow-[0_0_10px_2px_var(--aqua)]" />
+          <span
+            aria-hidden="true"
+            className="size-1.5 rounded-full bg-aqua shadow-[0_0_10px_2px_var(--aqua)]"
+          />
           Pelsall · Walsall · {business.postcode}
         </p>
         <h1
@@ -108,10 +121,13 @@ export function Hero() {
           className="fade-up mt-5 max-w-md leading-relaxed text-midnight-muted sm:text-lg lg:mt-8 lg:max-w-lg"
           style={{ animationDelay: "240ms" }}
         >
-          Pure-water window, gutter and solar panel cleaning across Pelsall, Walsall and Cannock. Punctual,
-          friendly and fairly priced.
+          Pure-water window, gutter and solar panel cleaning across Pelsall, Walsall and Cannock.
+          Punctual, friendly and fairly priced.
         </p>
-        <div className="fade-up mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10" style={{ animationDelay: "360ms" }}>
+        <div
+          className="fade-up mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10"
+          style={{ animationDelay: "360ms" }}
+        >
           <WhatsAppButton data-hero-cta />
           <CallButton />
         </div>
